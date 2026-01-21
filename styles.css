@@ -1,6 +1,10 @@
 body {
   font-family: Arial;
+<<<<<<< HEAD
   background-color: green;
+=======
+  background-color: red;
+>>>>>>> feature-auth
 }
 
 h1 {
